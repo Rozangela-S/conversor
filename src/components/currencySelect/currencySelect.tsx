@@ -1,4 +1,13 @@
-export function CurrencySelect() {
+type Currency = 'usd' | 'eur' | 'gbp' | 'ars' | 'btc'
+
+interface CurrencySelectProps {
+  type: Currency;
+  setType: (type: Currency) => void;}
+
+export function CurrencySelect({ type, setType,}: 
+  CurrencySelectProps) {
+
+  
   return (
     <div className="space-y-2">
       <label
@@ -12,6 +21,8 @@ export function CurrencySelect() {
         <select
           id="currency"
           defaultValue="usd"
+          value={type}
+          onChange={(e) => setType(e.target.value as Currency)}
           className="h-12 w-full appearance-none rounded border border-slate-800 bg-[#0f1026] px-4 text-sm text-slate-100 outline-none transition focus:border-indigo-500"
         >
           <option value="usd">Dólar americano</option>
