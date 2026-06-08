@@ -3,6 +3,8 @@ import { ConvertButton } from "../convertButton/convenrtButton.js";
 import { CurrencySelect } from "../currencySelect/currencySelect.js";
 import { InputField } from "../inputField/inputField.js";
 
+// tenho que pegar o valor da moeda agora 
+
 const rates = {
   usd: 5.14,
   eur: 5.95,
